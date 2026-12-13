@@ -16,7 +16,11 @@ I like working on the questions that come up after a model makes a prediction. W
 
 ### [BizGuard AI](https://github.com/AbdulBa4i/bizguard-ai-public) · Business failure prediction
 
+[**Try the interactive demo**](https://abdulba4i.github.io/bizguard-ai-public/) · [Watch the 2-minute walkthrough](https://raw.githubusercontent.com/AbdulBa4i/abdulba4i/main/assets/bizguard.mp4)
+
 For my final-year project, I built a way to inspect a business risk estimate. SHAP shows which financial and operational inputs pushed the estimate up or down. You can change an input and compare the new result with the original.
+
+In a separate study of historical Taiwanese companies, my XGBoost model detected 32 of 44 bankruptcies in the test set, with 53 false alarms. Switch between two cutoffs in the demo to see how the trade-off changes.
 
 `Python` `XGBoost` `SHAP` `FastAPI` `React`
 
