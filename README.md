@@ -1,32 +1,49 @@
-![Profile Banner](https://github.com/AbdulBa4i/abdulba4i/blob/main/banner.png)
+<p align="center">
+  <img src="./assets/header.svg" width="100%" alt="Abdul Bari Siddiqua | Applied machine learning and software engineering | Open to internships">
+</p>
+<p align="center">
+  <a href="https://github.com/AbdulBa4i/abdulba4i/blob/main/RESUME.md"><img src="./assets/resume.svg" width="22%" alt="Résumé"></a>
+  <a href="#selected-projects"><img src="./assets/projects.svg" width="22%" alt="Projects"></a>
+  <a href="https://www.linkedin.com/in/abdul-bari-164569400/"><img src="./assets/linkedin.svg" width="22%" alt="LinkedIn"></a>
+  <a href="mailto:abdulbarisiddiqualn@gmail.com"><img src="./assets/email.svg" width="22%" alt="Email"></a>
+</p>
 
-<h1 align="center">Hi 👋, I'm Abdul Bari</h1>
+I’m **Abdul Bari Siddiqua**, a final-year engineering student at Anjuman Institute of Technology and Management in Bhatkal. I’m looking for **machine learning and software engineering internships**.
 
-I'm a final-year engineering student interested in applied machine learning and Python development. I build tools that help people inspect model predictions and compare decisions.
+I like working on the questions that come up after a model makes a prediction. Why did this business get a high risk score? How many false alarms would we accept to catch one more late delivery?
 
 ## Selected projects
 
-### [Threshold Lab](https://github.com/AbdulBa4i/threshold-lab) · Machine learning evaluation
-How many false alarms are worth catching one more late delivery? I added a threshold explorer to a Python learning studio, along with two exercises on confusion matrices, precision and recall. I wrote boundary tests and browser checks for the new exercises.
-
 ### [BizGuard AI](https://github.com/AbdulBa4i/bizguard-ai-public) · Business failure prediction
-My academic project uses XGBoost to estimate business risk and SHAP to explain which inputs influenced a prediction. Users can change financial or operational inputs and compare scenarios.
 
-### [Offline Q&A](https://github.com/AbdulBa4i/rag-qna-chatbot) · Document retrieval
-I adapted a chatbot to rank passages with BM25 in the browser. A Python utility turns a PDF into a searchable local page with references to the original page numbers.
+For my final-year project, I built a way to inspect a business risk estimate. SHAP shows which financial and operational inputs pushed the estimate up or down. You can change an input and compare the new result with the original.
 
-### [Junction Lab](https://github.com/AbdulBa4i/junction-lab) · Traffic simulation
-I built a repeatable comparison of fixed and adaptive signal timing. Both strategies see the same simulated arrivals, so I can compare queue lengths and waiting times and export the results to CSV.
+`Python` `XGBoost` `SHAP` `FastAPI` `React`
 
-[Browse my repositories](https://github.com/AbdulBa4i?tab=repositories)
+### [Threshold Lab](https://github.com/AbdulBa4i/threshold-lab) · Classification metrics
 
-I'm also working on document compliance and learning more about deploying ML models. I'm open to collaborating on Python automation, applied ML and web apps.
+I added an interactive threshold explorer and two exercises to a Python learning studio. Move the cutoff to see which deliveries get flagged, then implement the same calculations in Python.
 
-[LinkedIn](https://www.linkedin.com/in/abdul-bari-164569400/) · [Email](mailto:abdulbarisiddiqualn@gmail.com)
+> **Why the cutoff matters**<br>
+> In the sample, the model flags five orders and three of them arrive late. It catches three of the four late orders. That gives us **60% precision** and **75% recall**. Lower the cutoff from 50 to 33 to catch the fourth delay and see how many more orders need checking.
 
-<h3 align="left">Languages and tools</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> </p>
+### [Signal Ledger](https://github.com/AbdulBa4i/signal-ledger) · Market data quality
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=AbdulBa4i&show_icons=true&locale=en&layout=compact" alt="AbdulBa4i" /></p>
+Before computing an indicator, I want to know whether the price history is usable. I added a standalone Python checker to a market research workstation so I can inspect a daily CSV before loading it into the dashboard.
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=AbdulBa4i&show_icons=true&locale=en" alt="AbdulBa4i" /></p>
+## Try a project in your browser
+
+| Project | What to try | Code |
+| --- | --- | --- |
+| [Ask Abdul](https://abdulba4i.github.io/rag-qna-chatbot/) | Ask how BizGuard works. The browser ranks passages with BM25 and shows the matching text. | [Source](https://github.com/AbdulBa4i/rag-qna-chatbot) |
+| [CaptionDesk](https://abdulba4i.github.io/CaptionDesk/) | Open the sample and check the first subtitle. Both the opening time and the cue timing changed. | [Source](https://github.com/AbdulBa4i/CaptionDesk) |
+
+## Tools I use
+
+| Area | Tools |
+| --- | --- |
+| Model training and evaluation | Python, scikit-learn, XGBoost, SHAP, pandas, NumPy |
+| Applications and data | FastAPI, React, TypeScript, Streamlit, SQL, SQLite |
+| Testing and delivery | pytest, Playwright, GitHub Actions |
+
+[Browse my repositories](https://github.com/AbdulBa4i?tab=repositories) · [Get in touch](mailto:abdulbarisiddiqualn@gmail.com)
