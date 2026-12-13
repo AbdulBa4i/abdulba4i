@@ -2,7 +2,7 @@
 
 **Machine learning and software engineering** · Bhatkal, Karnataka, India
 
-[GitHub](https://github.com/AbdulBa4i) · [LinkedIn](https://www.linkedin.com/in/abdul-bari-164569400/) · [Email](mailto:abdulbarisiddiqualn@gmail.com)
+[Portfolio](https://abdulba4i.github.io/abdulba4i/) · [Download PDF](https://abdulba4i.github.io/abdulba4i/Abdul-Bari-Siddiqua.pdf) · [GitHub](https://github.com/AbdulBa4i) · [LinkedIn](https://www.linkedin.com/in/abdul-bari-164569400/) · [Email](mailto:abdulbarisiddiqualn@gmail.com)
 
 Final-year engineering student seeking an internship in applied machine learning or software development. My projects cover model evaluation, explainable predictions and document retrieval.
 
@@ -33,7 +33,7 @@ Anjuman Institute of Technology and Management, Bhatkal · Visvesvaraya Technolo
 ### [Ask Abdul](https://github.com/AbdulBa4i/rag-qna-chatbot) · [Live demo](https://abdulba4i.github.io/rag-qna-chatbot/)
 
 - Adapted a chatbot to rank passages locally with BM25. Built a Python utility that turns text PDFs into offline search pages with page references.
-- Added 13 automated tests for retrieval and PDF processing.
+- Added 15 automated tests for retrieval and PDF processing.
 
 ### Junction Lab
 

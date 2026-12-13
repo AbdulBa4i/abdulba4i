@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Abdul Bari Siddiqua | Applied machine learning &amp; Python</title>
+<meta name="description" content="Explore Abdul Bari Siddiqua’s projects in explainable machine learning, model evaluation and offline document search. Open to internships.">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<a class="skip" href="#work">Skip to work</a>
+<header><a class="mark" href="#home" aria-label="Abdul Bari Siddiqua home">AB<span>.</span></a>
+<nav><a href="#work">Work</a><a href="#notes">Notes</a><a href="#about">About</a><a href="Abdul-Bari-Siddiqua.pdf">Résumé ↗</a></nav></header>
+<main id="home">
+<section class="hero">
+<div><small class="available"><i></i> Open to internships</small>
+<h1>Abdul Bari<br>Siddiqua<span>.</span></h1>
+<p class="lead">I build Python tools for exploring model predictions and searching documents.</p>
+<div class="links"><a class="primary" href="#work">Explore my work ↓</a><a href="mailto:abdulbarisiddiqualn@gmail.com">Email me ↗</a></div>
+</div>
+<figure>
+<figcaption><small>BizGuard AI / Test set</small><span>01</span></figcaption>
+<h2>What does a higher cutoff miss?</h2>
+<div id="dots" aria-hidden="true"></div>
+<div class="metrics" aria-live="polite"><div><b id="detected">32</b>Detected</div><div><b id="missed">12</b>Missed</div><div><b id="false">53</b>False alarms</div></div>
+<div class="switch" role="group" aria-label="Classification cutoff"><button aria-pressed="true" data-id="0">14.89% cutoff</button><button aria-pressed="false" data-id="1">50% cutoff</button></div>
+<p>Each dot represents one of 44 bankruptcy cases. False alarms come from the other 1,320 records.</p>
+</figure>
+</section>
+<section id="work"><small>01 / Selected work</small>
+<h2>Projects you can try</h2>
+<article>
+<div class="preview"><img src="demo.png" alt="The BizGuard synthetic model shows how sales growth shifts a score." width="1200" height="970"></div>
+<div><small>Final-year project</small><h3>BizGuard AI</h3>
+<p>When a business gets a high risk score, which inputs pushed it up? I used SHAP to show how individual features contributed to the model output.</p>
+<p>Try a downturn for a fictional business, then explore the separate historical bankruptcy study.</p>
+<code>Python · XGBoost · SHAP · FastAPI · React</code>
+<div class="links"><a class="primary" href="https://abdulba4i.github.io/bizguard-ai-public/">Launch demo ↗</a><a href="https://github.com/AbdulBa4i/bizguard-ai-public">Code ↗</a><a href="https://raw.githubusercontent.com/AbdulBa4i/abdulba4i/main/assets/bizguard.mp4">Video ↗</a></div>
+</div></article>
+<article>
+<div class="preview cream"><img loading="lazy" src="search.png" alt="Ask Abdul retrieves a passage about BizGuard from the portfolio." width="1100" height="840"></div>
+<div><small>Information retrieval</small><h3>Ask Abdul</h3>
+<p>I adapted a résumé chatbot to run in the browser. BM25 ranks short passages and returns the source text. A Python utility turns a text PDF into a searchable offline page.</p>
+<p>Try a question about my projects, then ask one the profile doesn’t cover.</p>
+<code>JavaScript · Python · BM25 · pypdf</code>
+<div class="links"><a class="primary" href="https://abdulba4i.github.io/rag-qna-chatbot/">Ask a question ↗</a><a href="https://github.com/AbdulBa4i/rag-qna-chatbot">Code ↗</a></div>
+</div></article></section>
+<section id="notes"><small>02 / Engineering notes</small>
+<h2>Decisions behind the demos</h2>
+<details open><summary>Why 96.8% accuracy could be useless</summary>
+<p>Only 44 of 1,364 test records were labeled bankrupt. A classifier that never flagged a single company would get 1,320 records right, or 96.8% accuracy. It would miss every bankruptcy.</p>
+<p>I selected a threshold on validation data before evaluating the held-out set. Lowering the cutoff from 50% to 14.89% caught 17 more bankruptcies and produced 46 more false alarms. That is a workload decision as much as a modeling decision.</p>
+<p>These are historical observations from the <a href="https://doi.org/10.24432/C5004D">UCI Taiwanese Bankruptcy Prediction dataset</a> (Taiwan Economic Journal, 1999–2009, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>). The random split does not establish future performance.</p></details>
+<details><summary>How one verb triggered a bad search result</summary>
+<p>“Where did you use Kubernetes?” returned a passage because it contained “use”. I filtered generic verbs for profile questions while keeping them searchable in arbitrary PDF text.</p>
+<p>On my small development set, irrelevant matches dropped from two to zero across six unsupported questions. All 19 supported questions still ranked the expected passage first. This checks known cases and leaves open how well synonyms or new questions will work.</p>
+<a href="https://github.com/AbdulBa4i/rag-qna-chatbot/blob/main/evaluate.js">Read the evaluation script ↗</a></details>
+</section>
+<section id="about"><small>03 / About</small><h2>From Bhatkal, Karnataka</h2>
+<p class="lead">I’m a final-year engineering student at Anjuman Institute of Technology and Management, graduating in May 2027. I’m looking for an internship in applied machine learning or software engineering.</p>
+<div class="links"><a class="primary" href="Abdul-Bari-Siddiqua.pdf">View résumé ↗</a><a href="https://github.com/AbdulBa4i">GitHub ↗</a><a href="https://www.linkedin.com/in/abdul-bari-164569400/">LinkedIn ↗</a></div>
+</section></main>
+<footer><a href="mailto:abdulbarisiddiqualn@gmail.com">abdulbarisiddiqualn@gmail.com ↗</a><a href="#home">Top ↑</a></footer>
+<script>
+const dots = document.querySelector('#dots');
+for(let i=0;i<44;i++) dots.append(document.createElement('i'));
+function select(id){
+ const [tp,fp] = [[32,53],[15,7]][id];
+ document.querySelector('#detected').textContent=tp;
+ document.querySelector('#missed').textContent=44-tp;
+ document.querySelector('#false').textContent=fp;
+ [...dots.children].forEach((dot,i)=>dot.classList.toggle('found',i<tp));
+ document.querySelectorAll('button').forEach((b,i)=>b.setAttribute('aria-pressed',i===id));
+}
+document.querySelectorAll('button').forEach(b=>b.onclick=()=>select(Number(b.dataset.id)));
+select(0);
+</script>
+</body></html>

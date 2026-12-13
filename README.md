@@ -3,7 +3,7 @@
 </p>
 <p align="center">
   <a href="https://github.com/AbdulBa4i/abdulba4i/blob/main/RESUME.md"><img src="./assets/resume.svg" width="22%" alt="Résumé"></a>
-  <a href="#selected-projects"><img src="./assets/projects.svg" width="22%" alt="Projects"></a>
+  <a href="https://abdulba4i.github.io/abdulba4i/"><img src="./assets/portfolio.svg" width="22%" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/abdul-bari-164569400/"><img src="./assets/linkedin.svg" width="22%" alt="LinkedIn"></a>
   <a href="mailto:abdulbarisiddiqualn@gmail.com"><img src="./assets/email.svg" width="22%" alt="Email"></a>
 </p>
