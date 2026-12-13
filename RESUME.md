@@ -25,7 +25,7 @@ Anjuman Institute of Technology and Management, Bhatkal · Visvesvaraya Technolo
 - Prepared financial and operational data, selected features and evaluated models to estimate business failure risk.
 - Used SHAP to explain individual XGBoost predictions. Connected a FastAPI backend to a React interface for comparing scenarios.
 
-### [Threshold Lab](https://github.com/AbdulBa4i/threshold-lab)
+### Threshold Lab
 
 - Added an interactive classification threshold explorer and Python exercises on confusion matrices, precision and recall.
 - Tested boundary conditions including a score exactly at the cutoff and a classifier that flags no orders.
@@ -35,7 +35,7 @@ Anjuman Institute of Technology and Management, Bhatkal · Visvesvaraya Technolo
 - Adapted a chatbot to rank passages locally with BM25. Built a Python utility that turns text PDFs into offline search pages with page references.
 - Added 13 automated tests for retrieval and PDF processing.
 
-### [Junction Lab](https://github.com/AbdulBa4i/junction-lab)
+### Junction Lab
 
 - Compared fixed and adaptive traffic signals using identical simulated arrivals. Recorded queue lengths and waiting times for analysis in CSV files.
 
