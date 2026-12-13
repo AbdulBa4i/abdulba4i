@@ -2,20 +2,21 @@
 
 <h1 align="center">Hi 👋, I'm Abdul Bari</h1>
 
-I'm a final-year Information Science Engineering student interested in machine learning and entrepreneurship. I use Python to explore questions like how to explain a business risk prediction and how many false alarms a model produces.
+I'm a final-year engineering student interested in applied machine learning and Python development. I build tools that help people inspect model predictions and compare decisions.
 
 ## Selected projects
 
-[**BizGuard AI**](https://github.com/AbdulBa4i/bizguard-ai-public) is my academic project on business failure prediction. I'm interested in how people can understand the factors behind a risk score and use them to make decisions.
+### [Threshold Lab](https://github.com/AbdulBa4i/threshold-lab) · Machine learning evaluation
+How many false alarms are worth catching one more late delivery? I added a threshold explorer to a Python learning studio, along with two exercises on confusion matrices, precision and recall. I wrote boundary tests and browser checks for the new exercises.
 
-### Open-source projects I've adapted
+### [BizGuard AI](https://github.com/AbdulBa4i/bizguard-ai-public) · Business failure prediction
+My academic project uses XGBoost to estimate business risk and SHAP to explain which inputs influenced a prediction. Users can change financial or operational inputs and compare scenarios.
 
-| Project | What I added |
-| --- | --- |
-| [Metric Lab](https://github.com/AbdulBa4i/metric-lab) | A slider shows how changing a cutoff affects late delivery predictions. I added two Python exercises on confusion matrices, precision and recall to [TarkAI](https://github.com/ZephyrusZorro/tark-ai). |
-| [Junction Lab](https://github.com/AbdulBa4i/junction-lab) | I adapted [a traffic signal simulator](https://github.com/ZephyrusZorro/ai-traffic-signal-optimization) to compare fixed and adaptive timing using the same simulated arrivals. You can rerun the experiments and export the results to CSV. |
+### [Offline Q&A](https://github.com/AbdulBa4i/rag-qna-chatbot) · Document retrieval
+I adapted a chatbot to rank passages with BM25 in the browser. A Python utility turns a PDF into a searchable local page with references to the original page numbers.
 
-Both projects build on MIT-licensed work by [Faris Ruknuddin](https://github.com/ZephyrusZorro).
+### [Junction Lab](https://github.com/AbdulBa4i/junction-lab) · Traffic simulation
+I built a repeatable comparison of fixed and adaptive signal timing. Both strategies see the same simulated arrivals, so I can compare queue lengths and waiting times and export the results to CSV.
 
 [Browse my repositories](https://github.com/AbdulBa4i?tab=repositories)
 
