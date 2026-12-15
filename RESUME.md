@@ -8,7 +8,7 @@ Final-year engineering student seeking an internship in applied machine learning
 
 ## Education
 
-**Bachelor of Engineering** · Expected May 2027<br>
+**Bachelor of Engineering in Computer Science and Engineering (AI & ML)** · Expected May 2027<br>
 Anjuman Institute of Technology and Management, Bhatkal · Visvesvaraya Technological University
 
 ## Technical skills
