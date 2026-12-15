@@ -24,11 +24,19 @@ In a separate study of historical Taiwanese companies, my XGBoost model detected
 
 `Python` `XGBoost` `SHAP` `FastAPI` `React`
 
+### [Threshold Lab](https://github.com/AbdulBa4i/threshold-lab) · Classification metrics
+
+I added a cutoff explorer and two Python exercises. In the sample, cutoffs of 33 and 50 give the same F1 score, but one catches an extra late delivery and requires checking three more orders.
+
+### [Junction Lab](https://github.com/AbdulBa4i/junction-lab) · Traffic simulation
+
+I compared fixed and adaptive signals on identical arrival traces. In the 15-minute commute example, adaptive timing served 536 vehicles versus 432 for fixed timing. Fixed timing produced less delay under balanced demand.
+
 ## Try a project in your browser
 
 | Project | What to try | Code |
 | --- | --- | --- |
-| [Ask Abdul](https://abdulba4i.github.io/rag-qna-chatbot/) | Ask how BizGuard works. The browser ranks passages with BM25 and shows the matching text. | [Source](https://github.com/AbdulBa4i/rag-qna-chatbot) |
+| [PassagePilot](https://abdulba4i.github.io/passagepilot/) | Ask how BizGuard works. The browser ranks passages with BM25 and shows the matching text. | [Source](https://github.com/AbdulBa4i/passagepilot) |
 
 ## Tools I use
 

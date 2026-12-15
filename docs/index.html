@@ -38,13 +38,16 @@
 <div class="links"><a class="primary" href="https://abdulba4i.github.io/bizguard-ai-public/">Launch demo ↗</a><a href="https://github.com/AbdulBa4i/bizguard-ai-public">Code ↗</a><a href="https://raw.githubusercontent.com/AbdulBa4i/abdulba4i/main/assets/bizguard.mp4">Video ↗</a></div>
 </div></article>
 <article>
-<div class="preview cream"><img loading="lazy" src="search.png" alt="Ask Abdul retrieves a passage about BizGuard from the portfolio." width="1100" height="840"></div>
-<div><small>Information retrieval</small><h3>Ask Abdul</h3>
+<div class="preview cream"><img loading="lazy" src="search.png" alt="PassagePilot retrieves a passage about BizGuard from the portfolio." width="1100" height="840"></div>
+<div><small>Information retrieval</small><h3>PassagePilot</h3>
 <p>I adapted a résumé chatbot to run in the browser. BM25 ranks short passages and returns the source text. A Python utility turns a text PDF into a searchable offline page.</p>
 <p>Try a question about my projects, then ask one the profile doesn’t cover.</p>
 <code>JavaScript · Python · BM25 · pypdf</code>
-<div class="links"><a class="primary" href="https://abdulba4i.github.io/rag-qna-chatbot/">Ask a question ↗</a><a href="https://github.com/AbdulBa4i/rag-qna-chatbot">Code ↗</a></div>
-</div></article></section>
+<div class="links"><a class="primary" href="https://abdulba4i.github.io/passagepilot/">Ask a question ↗</a><a href="https://github.com/AbdulBa4i/passagepilot">Code ↗</a></div>
+</div></article>
+<details><summary>Threshold Lab · When F1 hides the workload</summary><p>I added an interactive classifier and two Python exercises. Two cutoffs produce the same F1 score, yet one flags three more orders to catch one additional late delivery.</p><a href="https://github.com/AbdulBa4i/threshold-lab">Explore the experiment ↗</a></details>
+<details><summary>Junction Lab · Traffic simulation</summary><p>I compared fixed and adaptive signals on identical arrival traces. In the sample commute, adaptive timing served 104 more vehicles in 15 minutes. Fixed timing produced less delay in the balanced example.</p><a href="https://github.com/AbdulBa4i/junction-lab">Inspect the simulation ↗</a></details>
+</section>
 <section id="notes"><small>02 / Engineering notes</small>
 <h2>Decisions behind the demos</h2>
 <details open><summary>Why 96.8% accuracy could be useless</summary>
@@ -54,7 +57,7 @@
 <details><summary>How one verb triggered a bad search result</summary>
 <p>“Where did you use Kubernetes?” returned a passage because it contained “use”. I filtered generic verbs for profile questions while keeping them searchable in arbitrary PDF text.</p>
 <p>On my small development set, irrelevant matches dropped from two to zero across six unsupported questions. All 19 supported questions still ranked the expected passage first. This checks known cases and leaves open how well synonyms or new questions will work.</p>
-<a href="https://github.com/AbdulBa4i/rag-qna-chatbot/blob/main/evaluate.js">Read the evaluation script ↗</a></details>
+<a href="https://github.com/AbdulBa4i/passagepilot/blob/main/evaluate.js">Read the evaluation script ↗</a></details>
 </section>
 <section id="about"><small>03 / About</small><h2>From Bhatkal, Karnataka</h2>
 <p class="lead">I’m a final-year engineering student at Anjuman Institute of Technology and Management, graduating in May 2027. I’m looking for an internship in applied machine learning or software engineering.</p>
