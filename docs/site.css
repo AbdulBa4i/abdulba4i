@@ -58,3 +58,8 @@ button{font-size:13px}
 article{padding:18px 0 34px}
 footer{font-size:13px}
 }
+.labs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:24px 6%;margin-top:32px}
+.labs>div{border-top:1px solid var(--line);padding:28px 0;display:flex;flex-direction:column;align-items:start}
+.labs h3{font-size:32px;margin-bottom:0}
+.labs a{margin-top:auto}
+@media(max-width:380px){nav{gap:9px}header{font-size:12px}}

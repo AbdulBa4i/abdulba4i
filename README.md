@@ -4,39 +4,36 @@
 <p align="center">
   <a href="https://github.com/AbdulBa4i/abdulba4i/blob/main/RESUME.md"><img src="./assets/resume.svg" width="22%" alt="Résumé"></a>
   <a href="https://abdulba4i.github.io/abdulba4i/"><img src="./assets/portfolio.svg" width="22%" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/abdul-bari-164569400/"><img src="./assets/linkedin.svg" width="22%" alt="LinkedIn"></a>
-  <a href="mailto:abdulbarisiddiqualn@gmail.com"><img src="./assets/email.svg" width="22%" alt="Email"></a>
+  <a href="#featured-projects"><img src="./assets/projects.svg" width="22%" alt="Projects"></a>
 </p>
 
-I’m **Abdul Bari Siddiqua**, a final-year engineering student at Anjuman Institute of Technology and Management in Bhatkal. I’m looking for **machine learning and software engineering internships**.
+I’m **Abdul Bari Siddiqua**, a final-year computer science student specializing in AI and machine learning. I graduate in May 2027 and am looking for a **software engineering or applied ML internship**.
 
-I like working on the questions that come up after a model makes a prediction. Why did this business get a high risk score? Which inputs changed the score the most?
+I’m interested in how people check a result. In BizGuard, that means seeing which companies a model missed. In CaptionDesk, it means tracking a subtitle correction across revisions.
 
-## Selected projects
+## Featured projects
 
-### [BizGuard AI](https://github.com/AbdulBa4i/bizguard-ai-public) · Business failure prediction
+[![BizGuard AI shows the five largest contributions to a simulated risk score](docs/demo.png)](https://abdulba4i.github.io/bizguard-ai-public/)
 
-[**Try the interactive demo**](https://abdulba4i.github.io/bizguard-ai-public/) · [Watch the 2-minute walkthrough](https://raw.githubusercontent.com/AbdulBa4i/abdulba4i/main/assets/bizguard.mp4)
+### [BizGuard AI](https://github.com/AbdulBa4i/bizguard-ai-public) · Final-year project
 
-For my final-year project, I built a way to inspect a business risk estimate. SHAP shows which financial and operational inputs pushed the estimate up or down. You can change an input and compare the new result with the original.
+[Explore the model](https://abdulba4i.github.io/bizguard-ai-public/) · [Watch the walkthrough](https://raw.githubusercontent.com/AbdulBa4i/abdulba4i/main/assets/bizguard.mp4)
 
-In a separate study of historical Taiwanese companies, my XGBoost model detected 32 of 44 bankruptcies in the test set, with 53 false alarms. Switch between two cutoffs in the demo to see how the trade-off changes.
+Change a fictional company’s cash flow to see how SHAP explains the score. In a separate historical study, lowering the cutoff caught **17 more bankruptcies** and added **46 false alarms**. The demo lets you compare both review queues.
 
-`Python` `XGBoost` `SHAP` `FastAPI` `React`
+| Project | What to try |
+| --- | --- |
+| [PassagePilot](https://github.com/AbdulBa4i/passagepilot) | [Search offline](https://abdulba4i.github.io/passagepilot/) with BM25. Check the passage behind each result or turn a text PDF into a searchable HTML file with Python. |
+| [CircuitMate](https://github.com/AbdulBa4i/CircuitMate) | Follow the [lab guide](https://github.com/AbdulBa4i/CircuitMate/blob/main/docs/RUN_GUIDE.md) to identify a component and check its wiring against a cited manual page. |
+| [CaptionDesk](https://github.com/AbdulBa4i/CaptionDesk) | [Open the sample](https://abdulba4i.github.io/CaptionDesk/) and follow a missing sound description through two subtitle revisions. |
+| [Junction Lab](https://github.com/AbdulBa4i/junction-lab) | Compare two signal policies on the same simulated commute. Adaptive timing served 536 vehicles in 15 minutes, compared with 432 for fixed timing. |
+| [Causal Atlas](https://github.com/AbdulBa4i/Causal-Atlas) | Search simulated incidents by root cause and compare recovery plans. |
 
-### [Threshold Lab](https://github.com/AbdulBa4i/threshold-lab) · Classification metrics
+[![CaptionDesk compares text changes and a 240 millisecond timing shift](docs/captions.png)](https://abdulba4i.github.io/CaptionDesk/)
 
-I added a cutoff explorer and two Python exercises. In the sample, cutoffs of 33 and 50 give the same F1 score, but one catches an extra late delivery and requires checking three more orders.
+### What I’m studying
 
-### [Junction Lab](https://github.com/AbdulBa4i/junction-lab) · Traffic simulation
-
-I compared fixed and adaptive signals on identical arrival traces. In the 15-minute commute example, adaptive timing served 536 vehicles versus 432 for fixed timing. Fixed timing produced less delay under balanced demand.
-
-## Try a project in your browser
-
-| Project | What to try | Code |
-| --- | --- | --- |
-| [PassagePilot](https://abdulba4i.github.io/passagepilot/) | Ask how BizGuard works. The browser ranks passages with BM25 and shows the matching text. | [Source](https://github.com/AbdulBa4i/passagepilot) |
+In [Threshold Lab](https://github.com/AbdulBa4i/threshold-lab), two cutoffs give the same F1 score. One catches an extra late delivery but sends three more orders for review. I’m exploring how to report that workload alongside model accuracy.
 
 ## Tools I use
 
@@ -46,4 +43,4 @@ I compared fixed and adaptive signals on identical arrival traces. In the 15-min
 | Applications and data | FastAPI, React, TypeScript, Streamlit, SQL, SQLite |
 | Testing and delivery | pytest, Playwright, GitHub Actions |
 
-[Browse my repositories](https://github.com/AbdulBa4i?tab=repositories) · [Get in touch](mailto:abdulbarisiddiqualn@gmail.com)
+[Browse my repositories](https://github.com/AbdulBa4i?tab=repositories)
